@@ -120,6 +120,14 @@ status: always_building: true
     </td>
     <td width="40"></td>
     <td align="center" valign="top" width="200">
+      <img src="assets/images/aws-certified-cloud-practitioner (1).png" width="170" alt="AWS Certified Cloud Practitioner" />
+      <br />
+      <b>AWS Certified Cloud Practitioner</b>
+      <br />
+      <img src="https://img.shields.io/badge/AWS-FF9900?style=flat&logo=amazon-aws&logoColor=white" />
+    </td>
+    <td width="40"></td>
+    <td align="center" valign="top" width="200">
       <img src="assets/images/jlpt-n5-badge.jpg" width="170" alt="JLPT N5 Certified" />
       <br />
       <b>JLPT N5 Certified</b>
@@ -150,6 +158,14 @@ status: always_building: true
   <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Prasanna-Nadrajan&theme=tokyonight" alt="Repos per Language" />
   <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Prasanna-Nadrajan&theme=tokyonight" alt="Most Commit Language" />
   <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Prasanna-Nadrajan&theme=tokyonight&utcOffset=5.5" alt="Productive Time (IST)" />
+</div>
+
+<!-- 2026 GitHub Wrapped -->
+<div align="center">
+  <br />
+  <a href="https://git-wrapped.com/profiles/Prasanna-Nadrajan" target="_blank">
+    <img src="https://git-wrapped.com/api/github/wrapped-card?username=Prasanna-Nadrajan&theme=0" alt="My 2026 GitHub Wrapped" />
+  </a>
 </div>
 
 ---
